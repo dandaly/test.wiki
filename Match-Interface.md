@@ -9,7 +9,7 @@ Match can be driven from either the command line tool (simply called 'match') or
 
 * [[Overview]]
 * [[Build]]
-* [[Test Tool]]
+* [[Match Tool]]
 * [[OvS Integration]]
 * [[Example 1]]
 * [[Example 2]]
